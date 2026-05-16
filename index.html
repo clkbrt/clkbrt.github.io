@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .name
+        {
+            font-family: Arial, sans-serif;
+        }
+        .about-line
+        {
+            font-size: 24px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+            color: #3678b7;
+            background-color: #BAD2EB;
+        }
+        
+        #introduction
+        {
+            font-size: 18px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+        .courses
+        {
+            font-size: 24px;
+            color: #3678b7;
+            background-color: #BAD2EB;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif
+         
+        }
+       
+        
+        #courses-taken
+        {
+            font-size: 18px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+        .interests
+        {
+            font-size: 24px;
+            color: #3678b7;
+            background-color: #BAD2EB;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif
+            
+        }
+        #interests
+        {
+            font-size: 18px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+        .submit
+        {
+            font-size: 24px;
+            color: #3678b7;
+            background-color: #BAD2EB;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif
+            
+            
+        }
+        #table-1
+        {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        #table-1 td, #table-1 th
+        {
+            border: 1px solid black;
+            padding-left: 5px;
+            padding-right: 5px;
+            
+        }
+        .hero
+        {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .sol
+        {
+            width: 80%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="sol">
+             <div class="name"><h1>Dog D. Dog</h1></div>
+    <div class="about-line">About</div>
+    <p id="introduction">Woof woof! <br>Hi, I'm Dog. I love <strong><span style="color: rgb(95, 41, 167);">User Interface Design</span></strong>.</p>
+    <div class="courses">Courses</div>
+    <p id="courses-taken">Here are some courses I've taken:</p>
+    <table id="table-1">
+    <tr>
+        <th>Course Number</th>
+        <th>Course Title</th>
+        <th>Semester Taken</th>
+    </tr>
+    <tr>
+        <th colspan="3">For Credit</th>
+    </tr>
+    <tr style="background-color: #eaeaea;">
+        <td style="color: #20518e; font-weight: bold;">6.813</td>
+        <td style="color: #5488cb;">User Interface Design</td>
+        <td style="color: #5488cb;">Spring 2014</td>
+    </tr>
+    <tr>
+        <td style="color: #20518e; font-weight: bold;">6.034</td>
+        <td>Artificial Intelligence</td>
+        <td>Fall 2013</td>
+    </tr>
+    <tr style="background-color: #eaeaea;">
+        <td style="color: #20518e; font-weight: bold;">6.006</td>
+        <td>Introduction to Algorithms</td>
+        <td>Fall 2013</td>
+    </tr>
+    <tr>
+        <th colspan="3">Listener</th>
+    </tr>
+    <tr style="background-color: #eaeaea;">
+        <td style="color: #5488cb; font-weight: bold;">6.867</td>
+        <td>Machine Learning</td>
+        <td>Fall 2013</td>
+    </tr>
+    <tr>
+        <td style="color: #5488cb; font-weight: bold;">6.830</td>
+        <td>Database Systems</td>
+        <td>Fall 2012</td>
+    </tr>
+
+    
+</table>
+        </div>
+        <div class="fotograf">
+            <img src="hoan72-dog-9670619.jpg" alt="Kopek Resmi" style="width: 250px; height: auto; border-radius: 10px;">
+        </div>
+    </div>
+   
+
+    <div class="interests">Interests</div>
+    <p id="interests">I'm interested <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-weight: bold;">HCI</span>, memes and youtube videos.</p>
+    <div class="submit">Submit Pet Information</div>
+    <p style="font-family: Arial, Helvetica, sans-serif;">Would love to know what kinds of pets you 'own' (you'll never own me). Submit below!</p>
+    <div class="name-input">
+        <label for="pet-name" style="font-family: Arial, Helvetica, sans-serif;">Name:</label>
+        <input type="text" id="pet-name" name="pet-name">
+    </div>
+    <div class="phylum-input">
+        <label for="phylum" style="font-family: Arial, Helvetica, sans-serif;">Phylum:</label>
+        <input type="text" id="phylum" name="phylum">
+    </div>
+    <div class="gender-input">
+        <label for="gender" style="font-family: Arial, Helvetica, sans-serif;">Gender:</label>
+        <input type="text" id="gender" name="gender">
+    </div>
+    <button>Submit</button>
+
+</body>
+</html>
